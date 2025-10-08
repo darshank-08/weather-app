@@ -1,0 +1,142 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+.root{
+    border: none;
+    margin: 30px 30px 10px 30px;
+    width: 90%;
+    max-width: 700px;
+    height: 400px;
+    align-self: center;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 10px 14px rgba(0, 0, 0, 0.15);
+}
+
+.loading{
+    font-size: 3rem;
+    color: rgba(0, 0, 0, 0.516);
+}
+
+.container{
+    height: 100%;
+    width: 100%;
+    border-radius: 10px;
+    display: grid;
+    grid-template-rows: 35% 30% 35%;
+}
+
+.weatherIcon{
+    height: 100%;
+    width: 100%;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 6rem;
+}
+
+.second{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.temp{
+    width: 60%;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center ;
+    gap: 30px;
+}
+
+.temp h1{
+    font-family: "arial", sans-serif;
+    font-weight: 100;
+    font-size: 2.5rem;
+}
+
+.condition{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0px;
+}
+
+.now{
+    font-size: 2rem;
+    margin: 0px;
+}
+
+.city_name{
+    font-size: 0.8rem;
+    margin: 0px;
+    position: relative;
+    bottom: 10px;
+}
+
+.data{
+    width: 40%;
+    background-color: rgba(109, 214, 191, 0.806);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.datetime{
+    font-weight: 500;
+    font-size: 1.2rem;
+    max-width: 120px;
+    color: white;
+}
+
+.details{
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); 
+  gap: 15px;
+  padding: 10px 20px;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.humidity{
+    font-weight: 500;
+}
+
+.humidity img{
+    height: 15px;
+    width: 15px;
+}
+
+/* for small screens */
+
+@media (max-width: 590px) {
+    .root{
+        height: 700px;
+    }
+
+    .container{
+        grid-template-rows: 30% 28% 42%
+    }
+
+    .temp{
+        flex-direction: column;
+    }
+
+    .details{
+        padding: 10px 0px 0px 0px;
+        gap: 10px;
+    }
+
+    .data p{
+        max-width: 100px;
+    }
+}

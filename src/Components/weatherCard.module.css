@@ -1,0 +1,30 @@
+.icon{
+    color: rgba(109, 214, 191, 0.806);
+    font-size: 1.3rem;
+}
+
+.card{
+    display: flex;
+    gap: 10px;
+    align-items: start;
+}
+
+.subcard{
+    display: flex;
+    gap: 10px;
+}
+
+
+
+/* for small screens */
+
+@media (max-width: 590px) {
+    .card{
+        justify-content: center;
+    }
+
+    .subcard{
+        display: flex;
+        width: 120px;
+    }
+}
